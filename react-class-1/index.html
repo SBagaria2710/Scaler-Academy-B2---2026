@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- <script src="script.js"></script> -->
+
+    <div id="root"></div>
+    <script type="module">
+        // // Step 1: Create the element
+        // const heading = document.createElement("h1");
+
+        // // Step 2: Set its content
+        // heading.textContent = "Hello, World!";
+
+        // // Step 3: Find the container
+        // const root = document.getElementById("root");
+
+        // // Step 4: Append the element
+        // root.appendChild(heading);
+
+        import React from "https://esm.sh/react@19/?dev";
+        import { createRoot } from "https://esm.sh/react-dom@19/client?dev";
+
+        // Step 1: Create a React element description
+        // const element = React.createElement(
+        //     "h1",
+        //     { id: "title", className: "main-heading", style: { color: "blue", fontSize: "24px" } },
+        //     "Hello, World!"
+        // );
+        // console.log(heading);
+
+        // const element = React.createElement(
+        //     "div",
+        //     null,
+        //     React.createElement("h1", null, "Welcome"),
+        //     React.createElement("p", null, "This is a paragraph")
+        // );
+
+        const element = (
+            <div>
+                <h1>Welcome</h1>
+                <p>This is a paragraph</p>
+            </div>
+        );
+
+        // Step 2: Create a React root for the DOM container
+        const root = createRoot(document.getElementById("root"));
+
+        // Step 3: Render the element
+        root.render(element);
+    </script>
+</body>
+
+</html>
+
+<!-- 
+<div>
+    <h1>Welcome</h1>
+    <p>This is a paragraph</p>
+</div>
+-->
+
+<!-- JSX: JavaScript XML -->
